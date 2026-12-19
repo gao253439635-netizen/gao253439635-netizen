@@ -9,7 +9,7 @@
 - **联系**：通过 GitHub 联系；手机 / 微信 / 邮箱按需提供
 - **个人品牌**：高祥 · AI设计魔法师 / AI Design Archmage ｜ 作品集 https://chengze9111.ccwu.cc/
 
-> 这是本人在 GitHub 上的唯一一份个人 AI 知识库，一份文档看完。手机号、微信号、QQ 邮箱未写入此公开仓库。
+> 这是本人在 GitHub 上的个人 AI 知识主文档，一份文档看完。分类档案另存于 [ai-personal-archive](https://github.com/gao253439635-netizen/ai-personal-archive) 仓库，内含 01 至 09 共九份分类文件；本页负责一页总览，分类仓库负责分卷细节。手机号、微信号、QQ 邮箱未写入任何公开仓库。
 
 **目录**：① 我在做什么 ② 技能栈 ③ 工作经历 ④ 教育与证书 ⑤ 项目与作品 ⑥ 学习与转型 ⑦ 工作方法与约定 ⑧ 电商工作区知识与方法 ⑨ 问题与结论 ⑩ 个人与自我认知 ⑪ 信息冲突清单 ⑫ 资料索引与隐私
 
@@ -312,7 +312,12 @@ AI 工具的学习路径与掌握程度见[技能栈](#2-技能栈)，具体学�
 | F:\高祥BOSS优化_（简历）\作品集PNG.png | 作品集图片原件 |
 | F:\高祥BOSS优化_（简历）\ai-archmage | 作品集网站源码仓库 |
 | C:\Users\GaoXi\WorkBuddy\codex-sessions\2026-08\16_AI大魔法师作品集网站\简历信息_BOSS直聘在线简历_2026-10-30.md | BOSS 在线简历页面存档 |
+| C:\Users\GaoXi\WorkBuddy\codex-sessions\2026-08\16_AI大魔法师作品集网站\投递清单_2026-08-19.md | 8 月 19 日投递行动清单，话术与住宿门槛同 20 日版，主攻城市为盐城 |
+| C:\Users\GaoXi\WorkBuddy\codex-sessions\2026-08\16_AI大魔法师作品集网站\投递记录_自动投递.md | 每日投递执行记录，全职与兼职两类 |
+| C:\Users\GaoXi\WorkBuddy\codex-sessions\2026-08\16_AI大魔法师作品集网站\对话记录.md | 作品集网站项目会话存档 |
+| C:\Users\GaoXi\WorkBuddy\codex-sessions\2026-08\16_AI大魔法师作品集网站\overview.md | 作品集网站实施概览，问题与结论来源 |
 | C:\Users\GaoXi\.168-know-me\profile.md | 168 域个人档案源文件 |
+| https://github.com/gao253439635-netizen/ai-personal-archive | 个人分类档案公开仓库，01 至 09 共九份，09 为 168 知我档案，2026-12-15 推送 |
 | C:\Users\GaoXi\WorkBuddy\个人档案_完整版_2026-12-14.md | 本机完整版档案（含未脱敏联系方式，不公开） |
 
 **引用（MLA）**
@@ -324,6 +329,7 @@ AI 工具的学习路径与掌握程度见[技能栈](#2-技能栈)，具体学�
 "siteConfig.json." 本地文件, 10 Sept. 2026.
 "overview.md." 本地文件, 15 Aug. 2026.
 "投递记录_自动投递.md." 本地文件, 9 Dec. 2026.
+"投递清单_2026-08-19.md." 本地文件, 19 Aug. 2026.
 "投递清单_2026-08-20.md." 本地文件, 20 Aug. 2026.
 "对话记录.md." 本地文件, 1 Aug. 2026.
 "阿水电商81集-全量总结.md." 本地文件, 27 Oct. 2026.
